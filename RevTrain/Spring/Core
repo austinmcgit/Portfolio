@@ -1,0 +1,69 @@
+Spring
+Core
+
+Infra support to Java apps
+Lightrail
+
+POJO
+
+20 Modules
+Aspects
+AOP (Aspect Oriented Programming)
+Core Container
+    Beans, Core, Context, Expression Lang
+Data Access/Integration
+    JDBC, ORM, OXM, JMS, Transactions
+Instrumentation
+Test
+Web
+    Web, Servlet, Portlet, Struts
+
+Dependency Injection
+    Design Pattern
+    Constructor, Setter, Field
+Inversion of Control
+    objects and dependencies
+
+
+FileSystemResource
+XmlBeanFactory
+ClassPathXmlApplicationContext
+AnnotationConfigApplicationContext
+
+XML Based injection
+Java Based injection
+    @(Configuration, Bean, Qualifier, Scope,ComponentScan)
+
+Annotation based config
+Component Scanning
+    Stereotype Annotations 
+   @(Component, Service, Repository, Controller)
+
+BEANS BEANS BEANS 
+
+Scopes
+Request
+Session
+Application
+Websocket
+Singleton: Stateless
+Prototype: Stateful
+
+Lombok
+Autogen Boilerplate code
+Annotations
+@(Getter, Setter, ToString, EqualsAndHashCode, RequiredArgsConstructor, NonNull, Data, Builder, SneakyThrows, Cleanup,, Log4j, Slf4j, Synchronized)
+
+CompletableFuture
+
+MockMVC 
+
+
+Modularity, Maintenance
+
+
+
+
+
+
+

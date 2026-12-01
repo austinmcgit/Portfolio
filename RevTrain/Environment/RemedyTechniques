@@ -1,0 +1,35 @@
+Run often;
+Print stmts;
+Google;
+Alternate Sol;
+Comment;
+Binary Search;
+Interactive Debugging;
+Automated Tests;
+Output Analysis;
+Rubber Duck;
+
+A disaster recovery plan should include:
+
+Backup, disaster, and business continuity plan
+IT support contacts
+Backup servers
+Cloud services
+External storage
+
+thread stack == method-call stack
+
+
+Exception vs Errors
+Compilation error. syntactic
+Exceptions are thrown when code is running.
+Checked or Unchecked.
+Not Derived . derived.
+from RuntimeException
+
+public void method() throws Exception { throw Exception; }
+
+
+Checked vs Unchecked Exceptions
+
+

@@ -1,0 +1,17 @@
+Stack and Heap 
+Memory
+
+Static Stack Thread Flush
+fast & safe
+StackOverFlowError
+
+Dynamic Heap Object Garbage Collector
+short, long, permanent (meta)
+OutOfMemoryError
+
+Max efficiency
+min overhead
+
+arrays: Static. Built-in.
+nodes: Dynamic. Custom.
+

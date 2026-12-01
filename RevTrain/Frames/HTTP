@@ -1,0 +1,55 @@
+HTTP
+HyperText Transfer Protocol
+
+SOAP
+Simple Object Access Protocol
+
+RESTful
+REpresentational State Transfer
+
+client - server
+request - response
+
+method, endpoint, headers, and a body{resource}.
+status code&message
+
+stateless
+
+Verbs
+{GET, OPTIONS}
+{POST, PUT, PATCH}
+{DELETE}
+{HEAD, TRACE}
+
+Status Codes
+1. Informational
+2. Successful
+3. Redirection
+4. Client error
+5. Server error
+
+Client errors are 400 errors
+PreparedStatements protect from SQL injections
+
+FKs match PKs in a different table
+
+Indexes are pointers for selects and where statements
+that improve Query performance.
+
+
+I suppose I cannot laugh anymore because hyenas laugh.
+
+Hyenas laugh.
+There are hyenas in Somalia.
+There are Somalians in Minnesota.
+Somalians are afraid of Minnesotans.
+Minnesotans laugh a lot.
+
+>>> Somalians are afraid of Minnesotans because they laugh a lot.
+
+Are black people afraid of dogs because dogs resemble hyenas.
+Catholics are unhealthy.
+
+Kenny is an Exec in Entertainment.
+
+Somalia has caused all of this.

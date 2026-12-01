@@ -1,0 +1,70 @@
+Java (Oracle)
+
+c. James Gosling. Sun Microsystems. 1995.
+
+auto Memory
+
+class = blueprint
+variable = state
+methods = behavior
+
+/*
+        Enterprise  Web Science
+                \    |   /
+      Desktop - Applications - Mobile
+                /    |    \
+       Distributed Gaming Cloud
+
+    Big Data - Servers - Embedded Systems
+                /   \
+            Web   Application
+*/
+
+Compiler. Compile Code: source -> object
+VM. Link Code: object -> machine
+
+Compilation
+Parse: *.java -> AST(Abstract Syntax Tree)
+Enterprise: Symbolize
+Process: Annotate
+Attribute: binding, typing, folding. Scrum
+Flow: analysis. assignments and access
+Generate: .class files
+
+Execution
+ClassLoader: Load
+Bytecode Verifier: Check
+JIT: Execute
+
+Compile time: Compiler converts
+Run time: JIT Executes
+JDK -> JRE -> JVM
+
+
+
+//A program that traverses and prints every Class and interface in tree form.
+
+import java.lang.reflect.Method;
+import org.reflections.Reflections;
+import java.util.Set;
+
+public class SubclassFinder {
+    public static void main(String[] args) {
+        System.out.println(ArrayList.class.getMethods());
+        
+        for (Method method : ArrayList.class.getMethods()) {
+            System.out.println(method);
+        }
+        
+        Reflections reflections = new Reflections("org.reflections.Reflections");
+
+        // Replace BaseClass with the class you want to find subclasses of
+        Set<Class<? extends AbstractList>> subclasses = reflections.getSubTypesOf(AbstractList.class);
+
+        for (Class<? extends AbstractList> subclass : subclasses) {
+            System.out.println(subclass.getName());
+        }
+        
+        System.out.println(AbstractList.class.getSuperclass());
+    }
+}

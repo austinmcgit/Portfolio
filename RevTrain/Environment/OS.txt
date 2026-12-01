@@ -1,0 +1,28 @@
+Opera...ting system
+
+/*
+[Process]->[Threads]->[Scheduling]->[Memory]
+
+        Management
+        /       \
+    Process     Memory
+*/
+
+Linux
++Accessible
++Savvy, Stable, Secure
+-Hard
+-Accountability
+VS
+macOS
++Multitasking
++Agile
+-Upgrades
+-Expensive
+VS
+Windows
++Popular
++Affordable
+-Target
+-Maintenance
+

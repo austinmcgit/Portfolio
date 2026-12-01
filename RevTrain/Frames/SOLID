@@ -1,0 +1,86 @@
+Design Principles
+
+Single Responsibility (SR)
+Open/Closed (OC)
+Liskov Substitution (LS)
+Interface Segregation (IS)
+Dependency Inversion (DI)
+
+SRP 
+A class should have only one reason to change
+One responsibility/job
+
+OCP
+Entities should be open for extension 
+but closed for modification
+Be able to add new functionality to a
+system without modifying exising code.
+Use Interfaces and Abstracts
+
+LSP
+Subtypes should be substitutable
+for their basetypes. 
+Sub should not change super.
+
+ISP
+Clients should not be forced to depend
+on interfaces they do not use.
+Interfaces should be small and focused
+
+DIP
+High-level modules should not depend on
+low-level modules. Both depend on Abstractions
+Use Interfaces and Abstractions to define the 
+behavior of your classes, and then use 
+dependency injection to provide the
+specific implementations.
+
+Liskov 
+Penguin extends Bird
+class Albatross extends Bird implements Flyable
+
+ISP
+class Truck extends Vehicle implements Enterable
+
+
+Maven. Java tool. 
+Dependency Manager
+Build automation
+Builds, Jars, Docs, Gits
+
+POM
+Project Coordinates  pom.xml
+<groupID> <artifactID>
+<version> <project>
+<modelVersion> <name>
+<properties> <dependencies>
+
+Phases
+Validate
+Compile
+Test
+Package
+Integration
+Verify
+Install
+Deploy
+
+Code Coverage
+% executed in Test
+
+pom.xml
+dependencies
+name
+scope
+packaging
+
+Report Analysis
+JaCoCo
+Lines Coverage
+Branches Coverage
+Cyclomatic complexity
+
+Test phase tests the compiled source code using
+a suitable unit testing framework.
+
+

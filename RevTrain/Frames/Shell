@@ -1,0 +1,33 @@
+Linux CL
+
+ls 
+cd 
+pwd
+mkdir 
+cat
+touch
+echo 
+grep 
+diff
+mv a b
+cp a b
+rm a
+
+Source Control Mgmt SCM
+
+VCS CVCS DVCS
+Centralized V Decentralized
+
+Git
+3 stages
+Modified Staged Committed
+
+the most popular repositories in Github,
+it includes bootstrap, react, d3, tensorflow,
+angular, etc.
+
+gitignore. gitnore. nor git. your git.
+Gitters in 4.
+
+The *NIX philosophy consists of free, open source
+software with small, composable programs.

@@ -1,0 +1,42 @@
+Collections
+
+Iterable, List, Set, Queue, Map
+
+Subs
+List
+    ArrayList, vector, LinkedList
+Set
+    HashSet, LinkedHashSet, SortedSet
+SortedSet
+    TreeSet
+Queue
+    LinkedList, PriorityQueue, 
+    ArrayQueue, ConcurrentLinkedQueue
+BlockingQueue
+    PriorityBlockingQueue, LinkedBlockingQueue, 
+    SynchronousQueue, ArrayBlockingQueue, TransferQueue
+TransferQueue
+    LinkedTransferQueue
+Deque
+    LinkedList, ArrayDeque, PriorityQueue, 
+    ArrayBlockingQueue, ConcurrentLinkedDeque
+Map
+    HashMap, HashTable, LinkedHashMap, SortedMap
+SortedMap
+    TreeMap
+
+Generics
+<T>
+
+Iterators
+ArrayList + LinkedList
+PQ
+Stacks & Vector
+Comparable & Comparator
+
+Collections is a class filled with static methods
+to manipulate Collections
+
+Optional - methods for presence
+orElseGet()==lambda
+

@@ -1,0 +1,74 @@
+Casting Converting
+Cutting
+
+Automatic
+Order: double > float > long > int
+Autocast requires the type to fit in the Casting
+
+
+Classes and Objects.
+
+
+Constructors
+If you create a custom constructor, 
+you need to create a default constructor.
+
+GC runs in the background by the VM.
+Removes objects w.o. & from heap
+requests:
+System.gc();
+Runtime.getRuntime().gc();
+System.runFinalization();
+
+C/++ manual memory management.
+
+
+Wrapper Classes
+
+wrapper, boxing
+Wrapper classes allow primitives to be stored
+in collections by objectifying types.
+nullability
+add functions
+generics
+autoboxing convert type to wrapper class
+unboxing
+treat primitives as objects
+.parsex() .valueOf()
+
+Encapsulation
+Conventions:
+private instances
+public modifiers
+
+contain instance, modify access
+gatekeeping
+
+promotes documentation
+Binding
+
+Private > Default > Protected > Public 
+Default w.i. package
+Protected inheritance
+
+//not concrete
+abstract class Shape {
+    abstract double area();
+    public abstract String toString();
+}
+
+abstract classes are to be inherited.
+Cannot create abstract object.
+define abstracts in child.
+1 abstract method -> abstract class
+can implement interfaces
+1-1
+
+interfaces
+1-N
+Methods: 'public' and 'abstract'
+Variables: 'public' 'static' and 'final'
+REQUIRED to implement all methods
+
+Abstracts cannot be objects.
+Need to be implemented in sub class.

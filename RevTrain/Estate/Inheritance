@@ -1,0 +1,34 @@
+Inheritance
+Single, Multi-level, Multiple, Hierarchical
+
+1-1
+1-1-1
+N-1
+1-N
+
+Passing
+
+Polymorphism
+    Over
+        Loading is Compile-time, static
+        Riding is Runtime, dynamic
+            Covariant, change type
+    Over
+    Hiding replaces the static method
+Polymorphism
+
+Object is a class inherited by all classes
+
+objective comparison
+== is for exact memory
+.equals() is for total equality
+
+Catching
+
+Overriding 
+Run override got this name because
+the Runtime Execution handles
+overriding.
+
+dynamic binding is the runtime binding of a 
+request to an object and one operation of the object.

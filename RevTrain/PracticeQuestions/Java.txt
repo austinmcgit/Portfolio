@@ -1,0 +1,46 @@
+PQ
+
+Ps and Qs
+Practice Questions.
+
+An object is an instance of a class
+object is an instance of an entity
+
+double is the default decimal type
+
+str mod ops return bool
+
+continue directs flow to the next loop iter 
+break breaks loop
+
+label_loop_x:
+loop{}
+
+break label_loop_x;
+continue label_loop_x;
+goto label_x;
+
+Drilling down is a troubleshooting technique where
+ you get more info on the specifications, 
+ configuration setup, and events that occurred.
+
+methods are stored in frames.
+
+Static variables are class level
+
+Heap is dynamic
+Heap access is not faster than stack
+
+A reference variable stores the reference
+to an object in memory
+
+Constructors initialize state
+
+Cannot force gc
+
+Checked Expressions are thrown before Runtime
+RuntimeExceptions are unchecked. always.
+Extend anything but RE.
+
+A class can only inherit from one class
+There is no multiple inheritance

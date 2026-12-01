@@ -1,0 +1,48 @@
+REST V SOAP
+
+REpresentational State Transfer
+Simple Object Access Protocol
+
+C: POST
+R: GET
+U: PUT, PATCH
+D: DELETE
+
+less bandwidth than SOAP
+
+Constrains:
+Connection
+States
+Cache
+Interface
+System
+Code on Demand
+
+Runs on XML, JSON, YAML, SAML
+
+AGAIN... scales, maintanence, interoperable, agile
+Piloting
+
+JSON:  KV
+
+A resource is a mapping to a set of entities.
+Singleton, Collection, Subs-Collection
+URN
+URI
+Archetypes:document, collection, store, and controller
+
+Consistency, Maintainable
+
+
+Auth 
+-entication
+-orization
+
+Logs
+
+Logback: Logger, Appender, Layout.
+Levels: TRACE, DEBUG, INFO, WARN, ERROR
+
+Priorities
+
+

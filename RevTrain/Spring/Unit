@@ -1,0 +1,36 @@
+Spring Boot Actuator
+
+End Points
+Metrics & History
+Logs, Audits, Tracers
+
+Applications:
+Monitoring
+Configs
+Optimizing
+Maintenance
+
+/actuator/health
+
+Endpoints
+/health, /info, /metrics, /loggers, /threadDump
+/heapdump, /auditevents, /httptrace, /env
+
+Unit Testing
+Applications
+Systems
+Commerce
+
+Integration Testing
+Component & Systems
+
+MockMVC and RESTTemplate
+
+mockito
+when().thenReturn();
+assertThat();
+
+DB Testing
+In-memory, container, instance.
+
+

@@ -1,0 +1,40 @@
+Creationals:
+Factory & Singleton
+
+*Factory*
+type ambiguity
+abstracts constructors
+(SR+OC)P
+
+Applications:
+Complex constructors
+Dependency Injections
+DB + Logs
+GUI 
+
+*Singleton*
+passing object
+lazy instantiation
+-threads
+
+Printer
+
+Applications:
+Logs
+DBC
+Caching
+Config
+Tasks
+
+Algos
+Recursive: Iter
+Greedy: Networks
+D&Q: Sorting
+Backtracking: Puzzles
+
+Searching:
+Linear O(n)
+Binary O(logn)
+Bubble O(n^2)
+Merge O(nlogn)
+Time

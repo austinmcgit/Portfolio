@@ -1,0 +1,45 @@
+Semantics.txt
+
+public static void main(String[] args) {
+    _public = access_modifier();
+    _static = non_access_modifier('procedural');
+    _void = return_type();
+}
+
+Methods are BLOCKS OF REUSABLE CODE
+Improves Maintenance
+
+Variable is a container for storing data.
+Primitve         V          Reference Types.
+contains value              contains address of value
+
+char 16 bits
+boolean 1 bit 
+byte 8 bits 
+short 16 bits
+int 32 bits 
+long 64 bits
+float 32 bits
+double 64 bits
+
+int digits = bits/2;
+Ternary. Unary.
+
+Control Flow
+Logical V Boolean ops
+&&  ||  V   &   |
+&& checks both values
+& checks first value
+Logically, & | should be faster. 
+
+Strings are Immutable, Reference-type Objects
+String == CharArray
+String Pool
+
+toUpperCase(); charAt(); Concat(); length(); trim(); replace();
+
+Fall-through logic. Execute all cases until case is met.
+break goto. 
+w.o. break; logic => case _:
+
+

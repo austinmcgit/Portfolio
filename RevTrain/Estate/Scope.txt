@@ -1,0 +1,44 @@
+----
+package secondpackage;
+
+class SecondClass {
+    public void out(){
+        System.out.println("method in secondpackage successfully called!");
+    }
+}
+
+package firstpackage;
+
+class Welcome {
+    import secondpackage.SecondClass;
+    public static void main(String[] args){
+        System.out.println("Package and class successfully created!");
+    }
+}
+----
+
+Static code can be accessed before a class object is created.
+
+Constants
+Utility Methods
+Factory Methods
+Counters and Trackers
+Singletons
+
+Static is used so methods can be 
+called without creating an object
+for the class
+Counts existance
+Static is for access, not modification
+
+Static blocks execute once upon load
+
+Static cannot use non-static entities 
+or this or super
+
+public protected default private
+
+Array
+Fixed size
+
+guy named Naldeep & Nicole @ BofA

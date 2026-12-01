@@ -1,0 +1,27 @@
+functional-interfaces
+
+fp
+
+Abstergo
+Apple Google
+
+lambdas and method references
+Func interfaces have one abstract method
+
+Method references
+myString::indexOf
+
+4 kinds of refs:
+static Class::method
+instance Object()::method
+non-instance Object::method
+contructor  Class::new == new Class();
+
+
+org.junit
+
+a test case should only test
+case should only test one specific
+application functionality in many ways.
+
+Functional interfaces have a single functionality

@@ -1,0 +1,141 @@
+SQL
+
+Database
+
+SQL Relational
+SW: PM - AoC - RoS
+DSL: Domain-specific language
+
+SQL Database Domains
+Oracle: Finance
+MySQL: Entertainment
+PostgreSQL: Social Media
+MSSQL: Sales
+MariaDB: Networking
+
+Subs:
+{D: [D, M, C, Q], T: [C]}
+
+SQL is based on ANSI standard ISO/IEC 9075:2016 (ANSI X3.135).
+
+*Consistency*
+
+Constraints
+PK, FK, UK,
+Not null, Check, Default
+
+Schema
+
+Tuple
+
+Data Integrity
+Storage Efficiency
+Application Compatibility
+=Accords
+
+3 Categorical Types
+Char
+Numeric
+Temporal
+
+'' V ""
+Single quotes are for data types
+Double quotes are for fields
+
+PK, FK, UK, CK
+Candidate Key
+
+JDBC
+
+PreparedStatement
+ExecuteUpdate
+
+DriverManager is for connecting to DBs
+commit is not a method in the Connections interface.
+
+Security
+Maintenance
+Flexibility
+Priorities
+
+For top security have creds be stored in env vars. Have .properties refer to those vars.
+
+Connection util 
+central configs
+generalized
+
+ConnectionFactory
+
+SELECT, INSERT, UPDATE, DELETE : DML
+ALTER, DROP : DDL
+DELETE removes rows from a table
+ALTER is DDL command
+CREATE SCHEMA
+DELETE V DROP V TRUNCATE
+DriverManager is an interface for connecting to DBs
+Connection contains methods for contacting a DB
+PreparedStatement allows mapping
+    Use bind variables
+
+CREATE VIEW x AS SELECT * FROM y;
+
+Measures:
+Least Privilege
+DB specific methods
+short-lived creds
+logs
+WAFs
+
+Mitigation : Passing
+Params
+Patches
+Petrify
+Procedures
+Privileges
+
+Composite Keys
+
+Normal forms
+1: All fields are atomic, columns unique, uid
+2: + non-keys are independent less pk
+3: + no non-keys functionality
+B: super keys
+
+Data Models
+JSON, KV, Graph, Wide-col, ERD
+
+JOINs
+CROSS INNER OUTER LEFT RIGHT SELF
+OUTER JOINs omit matching entrie.
+
+SET ops
+UNION INTERCEPT EXCEPT
+
+VIEWS
+
+DCL
+GRANT REVOKE
+TCL
+COMMIT ROLLBACK SAVEPOINT
+
+TRANSACTIONS
+
+ATOMIC CONSISTENT ISOLATED DURABLE
+ACID
+
+PROCEDURAL
+SEQUENCE
+TRIGGER
+FUNCTIONS
+STORED PROCEDURES
+
+Transactions are when we make DML statements 
+to a table
+
+Phantom Read:
+Reading news rows that are added during a transaction
+
+
+How do we claim that someone is American?
+When there is no Native American ancestor,
+yet their DNA matches that of a Native American, does this imply that they have adopted traits Native to America? Are they formally American?

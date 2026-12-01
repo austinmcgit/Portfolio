@@ -1,0 +1,29 @@
+Web framework for Java and Kotlin
+
+HTTP/2, WebSocket
+servlet
+
+OpenAPI, SwaggerUI, ReDoc
+Jetty
+
++ Remote Server figs
+Monitoring
+
+Handlers Context
+app.get("/users", UserController.fetchAllUsernames);
+app.get("/users/{id}", UserController.fetchById);
+http://localhost:7000/users/0
+
+Exception handling
+Mapping
+
+Context Object Param provides access to the
+HTTP request and sets the response objects
+
+define route handler: post("/", ctx->{});
+
+send JSON response: ctx.json(data).status(num);
+
+ExceptionHandler defines contracts
+
+

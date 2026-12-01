@@ -1,0 +1,55 @@
+Boot
+
+Auto-config, Opinionated
+
+Initializr
+
+Auto Config
+@(EnableAutoConfig, SpringBootApp)
+
+Speed and flexibility
+
+Starters
+spring-boot-starter
+    -web
+    -data-jpa
+    -security
+    -test
+
+@(Request, Get, Post)(Mapping)
+
+DevTools
+
+Environments
+
+YAML
+
+@Controller
+
+@RequestMapping
+    Provides URL mapping to a resource for any
+    HTTP method
+@ResponseBody
+
+GetPostPutDeletePatch
+
+@RequestParam extracts from query string
+@PathVariable extracts values from the URI path
+@RequestBody
+
+ResponseEntity
+@exception
+@ExceptionHandler
+
+@restcontroller annotation
+
+Actuators
+    get runtime info about the app via HTTP
+
+JUnit
+
+Setter Injections allow for optional dependencies
+
+autogen custom query
+
+All ep are enabled cept shutdown
