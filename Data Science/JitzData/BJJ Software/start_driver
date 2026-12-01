@@ -1,0 +1,15 @@
+'''
+A file for starting the selenium driver
+
+'''
+
+from webbrowser import Chrome
+from webdriver_manager.chrome import ChromeDriverManager
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+
+def start_driver():
+    driver = Chrome(ChromeDriverManager().install())
+    return driver
+
+
